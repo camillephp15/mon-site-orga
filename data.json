@@ -13738,7 +13738,8 @@
         "id": "info-ch3",
         "title": "Conception base de données",
         "exosTodo": "• Modèle Entité-Association vers Modèle Relationnel\n• Formes normales (1NF, 2NF, 3NF, BCNF)",
-        "methods": ""
+        "methods": "",
+        "notes": "Pas de schéma à faire mis peut être questions sur un schéma donné.\n\nSQL : requêtes, cré"
       },
       {
         "id": "info-ch2",
