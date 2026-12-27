@@ -14887,13 +14887,6 @@
                 "grade": 16.75,
                 "coef": 3,
                 "bonus": 0
-              },
-              {
-                "id": "ev_1793876375477",
-                "name": "PARTIEL",
-                "grade": null,
-                "coef": null,
-                "bonus": 0
               }
             ]
           },
@@ -14919,7 +14912,7 @@
               {
                 "id": "ev_1793876434122",
                 "name": "DS2",
-                "grade": 10,
+                "grade": 2,
                 "coef": 1,
                 "bonus": 0
               }
