@@ -14386,7 +14386,7 @@
         "id": "info-ch3",
         "title": "Conception base de données",
         "exosTodo": "• Modèle Entité-Association vers Modèle Relationnel\n• Formes normales (1NF, 2NF, 3NF, BCNF)",
-        "methods": "GROUP_CONCAT : permet de lister des éléments\nexemple : \nbase : L",
+        "methods": "GROUP_CONCAT : permet de lister des éléments\nexemple : \nLéa\tSQL\t16\nLéa\tAlgo\t14\nLéa\tSQL\t18\nTom\tSQL\t12\nTom\tAlgo\t15\n\n",
         "notes": "Pas de schéma à faire mis peut être questions sur un schéma donné.\n\nSQL : requêtes, création de tables\nPas de C# à coder mais il peut y avoir des questions dessus.\n\nNormalisation : tables données, et questions dessus"
       },
       {
