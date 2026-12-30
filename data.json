@@ -14908,6 +14908,13 @@
                 "grade": 2,
                 "coef": 1,
                 "bonus": 0
+              },
+              {
+                "id": "ev_1798626419844",
+                "name": "Partiel",
+                "grade": null,
+                "coef": 2,
+                "bonus": 0
               }
             ]
           },
